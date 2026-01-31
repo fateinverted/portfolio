@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <!-- Fonts & AOS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<!-- ADVANCED PAGE LOADER -->
+  <div id="loader">
+  <div class="loader-center">
+    <div class="ring ring-one"></div>
+    <div class="ring ring-two"></div>
+
+    <div class="loader-text">
+      <h2>AREESH</h2>
+      <span>Creative Portfolio</span>
+    </div>
+  </div>
+</div>
+
+  <!-- TOP NAVBAR -->
+  <header class="navbar">
+    <div class="logo">AREESH</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero" data-aos="fade-up">
+      <div class="hero-container">
+
+        <!-- LEFT -->
+        <div class="hero-text">
+          <h5>HI THERE!</h5>
+          <h1>I’M <span>AREESH</span></h1>
+          <div class="hero-badge">Frontend Developer • Problem Solver</div>
+          <p>
+             I build fast, scalable, and responsive web interfaces.
+        I focus on clean UI, performance, and solving real business problems.
+          </p>
+          <a href="#about" class="hero-btn">MORE ABOUT ME</a>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-image">
+          <div class="profile-pic">
+            <img src="https://picsum.photos/800/800" alt="Profile">
+          </div>
+
+          <!-- Rotating Arc -->
+          <svg class="arc" viewBox="0 0 460 460">
+            <circle cx="230" cy="230" r="200" fill="none" stroke="#fbbf24"
+                    stroke-width="4" stroke-dasharray="6 12">
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="0 230 230"
+                to="360 230 230"
+                dur="20s"
+                repeatCount="indefinite" />
+            </circle>
+          </svg>
+
+          <!-- Vertical Icons -->
+          <div class="icon-stack">
+            <div>🏠</div>
+            <div>👤</div>
+            <div>📁</div>
+            <div>💬</div>
+            <div>☎</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+  <!-- ABOUT SECTION -->
+<section id="about" class="about">
+  <div class="about-container">
+
+    <!-- LEFT IMAGE -->
+    <div class="about-image" data-aos="fade-right">
+      <img src="https://picsum.photos/700/800" alt="About Image">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="about-content" data-aos="fade-left">
+      <h5>ABOUT ME</h5>
+      <h2>Frontend Developer With<br><span>Problem-Solving Mindset</span></h2>
+
+      <p>
+  I’m a frontend developer focused on building scalable, performant,
+  and visually polished web applications. I enjoy turning complex
+  requirements into clean, user-friendly interfaces.
+  My work prioritizes usability, performance, and maintainable code.
+</p>
+
+      <div class="about-stats">
+        <div>
+          <h3>5+</h3>
+          <span>Years Experience</span>
+        </div>
+        <div>
+          <h3>120+</h3>
+          <span>Projects Done</span>
+        </div>
+        <div>
+          <h3>80+</h3>
+          <span>Happy Clients</span>
+        </div>
+      </div>
+
+      <a href="#portfolio" class="about-btn">VIEW PORTFOLIO</a>
+    </div>
+
+  </div>
+</section>
+<!-- PORTFOLIO -->
+<section id="portfolio" class="portfolio">
+  <h2 data-aos="fade-up">Latest <span>Projects</span></h2>
+
+  <div class="portfolio-grid">
+    <div class="portfolio-item" data-aos="zoom-in">
+      <img src="https://picsum.photos/400/400?1">
+      <div class="portfolio-overlay">
+        <h4>E-commerce Frontend</h4>
+        <span>HTML • CSS • JS</span>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-aos="zoom-in">
+      <img src="https://picsum.photos/400/400?2">
+      <div class="portfolio-overlay">
+        <h4>SaaS Dashboard</h4>
+        <span>UI • State Logic</span>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-aos="zoom-in">
+      <img src="https://picsum.photos/400/400?3">
+      <div class="portfolio-overlay">
+        <h4>Landing Page</h4>
+        <span>Conversion UI</span>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-aos="zoom-in">
+      <img src="https://picsum.photos/400/400?4">
+      <div class="portfolio-overlay">
+        <h4>Admin Panel</h4>
+        <span>Tables • Forms</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section id="testimonials" class="testimonials">
+  <div class="testimonials-container">
+
+    <div class="testimonials-heading" data-aos="fade-up">
+      <h5>TESTIMONIALS</h5>
+      <h2>What Clients <span>Say</span></h2>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <!-- Card -->
+      <div class="testimonial-card" data-aos="fade-up">
+        <p>
+          “Amazing work! The designs were modern, clean, and exactly what
+          we needed for our brand.”
+        </p>
+
+        <div class="client">
+          <img src="https://i.pravatar.cc/150?img=12" alt="">
+          <div>
+            <h4>John Carter</h4>
+            <span>Brand Manager</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="150">
+        <p>
+          “Highly professional and very creative. Delivered everything on
+          time with top quality.”
+        </p>
+
+        <div class="client">
+          <img src="https://i.pravatar.cc/150?img=32" alt="">
+          <div>
+            <h4>Sarah Malik</h4>
+            <span>Marketing Head</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+        <p>
+          “One of the best designers I’ve worked with. Communication and
+          creativity were outstanding.”
+        </p>
+
+        <div class="client">
+          <img src="https://i.pravatar.cc/150?img=45" alt="">
+          <div>
+            <h4>David Khan</h4>
+            <span>Startup Founder</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+  <div class="contact-container">
+
+    <div class="contact-heading" data-aos="fade-up">
+      <h5>CONTACT ME</h5>
+      <h2>Let’s Work <span>Together</span></h2>
+    </div>
+
+    <div class="contact-wrapper">
+
+      <!-- LEFT INFO -->
+      <div class="contact-info" data-aos="fade-right">
+        <h3>Get In Touch</h3>
+        <p>
+  Have a project, startup idea, or frontend issue?
+  I’m available for freelance work, UI development,
+  and frontend problem-solving.
+</p>
+
+        <div class="contact-item">
+          <span>📍</span>
+          <p>lahore, Pakistan</p>
+        </div>
+
+        <div class="contact-item">
+          <span>📧</span>
+          <p>fateinverted17@email.com</p>
+        </div>
+
+        <div class="contact-item">
+          <span>📞</span>
+          <p>+92 300 6520855</p>
+        </div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <form class="contact-form" data-aos="fade-left">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">SEND MESSAGE</button>
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-left">
+      <h3>AREESH</h3>
+      <p>
+  Frontend Developer specializing in modern UI,
+  performance optimization, and scalable web interfaces.
+</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Me</h4>
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📸</a>
+        <a href="#">🐦</a>
+        <a href="#">💼</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Areesh. All Rights Reserved.
+  </div>
+</footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1200, once: true });
+  </script>
+  <script>
+  // Smooth Scroll
+  document.querySelectorAll('.navbar nav a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      const targetSection = document.querySelector(targetId);
+
+      window.scrollTo({
+        top: targetSection.offsetTop - 70,
+        behavior: 'smooth'
+      });
+    });
+  });
+
+  // Active Link on Scroll
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('.navbar nav a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 100;
+      if (scrollY >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('active');
+      }
+    });
+  });
+</script>
+<script>
+  window.addEventListener('load', () => {
+    const loader = document.getElementById('loader');
+
+    setTimeout(() => {
+      loader.classList.add('hidden');
+    }, 800);
+
+    setTimeout(() => {
+      loader.style.display = 'none';
+    }, 1600);
+  });
+</script>
+
+
+
+</body>
+</html>
